@@ -1,0 +1,287 @@
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #fafafa;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            font-size: 14px;
+        }
+
+        .app-container {
+            max-width: 450px;
+            min-height: 100vh;
+            margin: 0 auto;
+            background-color: #fff;
+            position: relative;
+            
+        }
+
+        .nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 15px;
+            background-color: #fff;
+            border-bottom: 1px solid #dbdbdb;
+        }
+
+        .head1 {
+            font-size: 30px;
+            font-family: "sans serif";
+            font-weight: normal;
+            margin: 0;
+        }
+
+        .nav-icons {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .stories {
+           width: 100%;
+            height: auto;
+            display: block;
+            border-bottom: 1px solid #dbdbdb;
+        }
+         .stories img {
+            width: 100%;
+            display: block;
+        }
+
+        .post_header {
+            display: flex;
+            align-items: center;
+            padding: 10px 15px;
+            margin-left: -15px;
+        }
+        .profile-info {
+            display: flex;
+            align-items: center;
+        }
+
+
+        .poster {
+            display: flex;
+            flex-direction: column;
+            margin-left: 10px;
+        }
+
+         .profile img {
+            width: 40px; 
+            height: 40px; 
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .name {
+            font-size: 16px;
+            font-weight: inter;
+            margin: 0;
+        }
+
+        .place {
+            font-size: 14px;
+            color: black;
+            margin: 0;
+        }
+
+        .pic {
+            width: 100%;
+            height: auto;
+            display: block;
+            margin: 0;
+            padding: 0;
+        }
+
+        .pic img {
+            width: 100%;
+            display: block;
+            height: auto;
+            margin: 0;
+            padding: 0;
+        }
+
+        .post-end {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 15px 5px 15px;
+            margin-top: -10px;
+        }
+
+        .icon-1 {
+            display: flex;
+            gap: 16px;
+            margin-left: -10px;
+            margin-top: 20px;
+        }
+
+        .save img {
+            width: 26px;
+            height: 26px;
+            margin: 0;
+            padding: 0;
+            object-fit: contain;
+            margin-top: 25px;
+        }
+
+        .desc {
+            padding: 0 15px 5px 15px;
+        }
+
+        .desc-top {
+            display: flex;
+            align-items: center;
+            margin-bottom: 5px;
+        }
+
+        .desc-top img {
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            margin-left: -10px;
+            margin-top: 15px;
+        }
+
+        .desc-1 {
+            font-size: 14px;
+            font-weight: bold;
+            margin: 0 5px 0 0;
+            display: inline;
+            margin-left: 16px;
+            margin-top: 20px;
+        }
+
+        .caption {
+            display: flex;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .cap {
+            font-size: 14px;
+            font-weight: bold;
+            margin: 0 5px 0 0;
+            margin-left: -10px;
+        }
+
+        .caption p {
+            font-size: 14px;
+            margin: 0;
+            line-height: 1.4;
+            margin-left: 7px;
+        }
+
+        .end-icons {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background-color: #fff;
+            border-top: 1px solid #dbdbdb;
+            padding: 8px 0;
+        }
+
+        .ICONS {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            max-width: 450px;
+            margin: 0 auto;
+        }
+
+        .ICONS img {
+            width: 28px;
+            height: 28px;
+            object-fit: contain;
+        }
+
+        .ICONS img[alt="profile_nav"] {
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            border: 1px solid black;
+        }
+
+        . @media (min-width: 600px) {
+            .nav-icons {
+                max-width: 600px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <section class="app-container">
+        <section class="header">
+            <div class="nav">
+                <h1 class="head1">Instagram<h1>
+                        <div class="nav-icons">
+                            <img src="heart3.png" alt="icon">
+                            <img src="Vector.jpg" alt="icon">
+                        </div>
+            </div>
+        </section>
+        <section class="stories">
+            <div>
+                <img src="stry.png" alt="story">
+            </div>
+        </section>
+        <section class="post">
+            <div class="post_header">
+                <div class="profile">
+                    <img src="Profile Image.png" alt="profile">
+                </div>
+                <div class="poster">
+                    <h3 class="name">sandhiya_suchi</h3>
+                    <h4 class="place">ooty,tamilnadu</h4>
+                </div>
+            </div>
+            <div class="pic">
+                <img src="pic.png" alt="pic">
+            </div>
+            <div class="post-end">
+                <div class="icon-1">
+                    <img src="heart.png">
+                    <img src="Comment.png">
+                    <img src="send.png">
+                </div>
+                <div class="save">
+                    <img src="save.png">
+
+                </div>
+            </div>
+            <div class="desc">
+                <div class="desc-top">
+                    <img src="Inner Oval.png">
+                    <h5 class="desc-1">Liked by craig_love and 44,686 others</h5>
+
+                </div>
+                <div class="caption">
+                    <h5 class="cap">sandhiya_suchi</h5>
+                    <p>A bundle of joy wrapped in love.</p>
+                </div>
+
+
+            </div>
+
+        </section>
+        <section class="end-icons">
+            <div class="ICONS">
+                <img src="home.png">
+                <img src="search.png">
+                <img src="plus.png">
+                <img src="heart2.png">
+                <img src="Vector.jpg">
+            </div>
+        </section>
+
+    </section>
+
+</body>
+
+</html>
